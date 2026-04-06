@@ -1,0 +1,20 @@
+{
+  "name": "headless-wp/cms",
+  "description": "Headless WordPress",
+  "type": "project",
+  "require": {
+    "composer/installers": "^2.0",
+    "wpackagist-plugin/wp-graphql": "^2.10"
+  },
+  "repositories": [
+    {
+      "type": "composer",
+      "url": "https://wpackagist.org"
+    }
+  ],
+  "config": {
+    "allow-plugins": {
+      "composer/installers": true
+    }
+  }
+}
